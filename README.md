@@ -133,4 +133,4 @@ docker compose down -v     # elimina también el volumen (se pierden los datos)
 
 ## Créditos
 
-Aplicación DataAliment desarrollada por el equipo del Proyecto ABP (repositorio original: https://github.com/Jasiel2023/sistemadiarioalimentacion). En este repositorio se añadieron el `Dockerfile` multi-stage, el `Dockerfile.single`, el `docker-compose.yml` con red y volumen, el `.env.example`, el `.dockerignore` y este `README.md`. Los archivos Docker originales del equipo están en `docs/`.
+Aplicación DataAliment desarrollada de un ciclo anterior por el equipo de un compañero (repositorio original: https://github.com/Jasiel2023/sistemadiarioalimentacion). En este repositorio se añadieron el `Dockerfile` multi-stage, el `Dockerfile.single`, el `docker-compose.yml` con red y volumen, el `.env.example`, el `.dockerignore` y este `README.md`. Los archivos Docker originales del equipo están en `docs/`.
