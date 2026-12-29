@@ -1,7 +1,9 @@
 # APE 09 – DataAliment en contenedores (Dockerfile multi-stage + Docker Compose)
 
 **Asignatura:** Computación en la Nube – Universidad Nacional de Loja
+
 **Estudiante:** María Elizabeth Chuico Medina
+
 **Guía:** APE N.° 9 – Construcción de Dockerfiles y composición de microservicios con Docker Compose
 
 DataAliment es el sistema del Proyecto ABP para registrar lo que una persona come en el día y ver sus calorías y macronutrientes. Está hecho con **Java 21, Spring Boot, Vaadin y MySQL**. En este repositorio se empaqueta en una imagen Docker multi-stage y se ejecuta junto a su base de datos con Docker Compose.
@@ -131,4 +133,4 @@ docker compose down -v     # elimina también el volumen (se pierden los datos)
 
 ## Créditos
 
-Aplicación DataAliment desarrollada por el equipo del Proyecto ABP (repositorio original: https://github.com/Jasiel2023/sistemadiarioalimentacion). En este repositorio se añadieron el `Dockerfile` multi-stage, el `Dockerfile.single`, el `docker-compose.yml` con red y volumen, el `.env.example`, el `.dockerignore` y este `README.md`. Los archivos Docker originales del equipo están en `docs/`.
+Aplicación DataAliment desarrollada de un ciclo anterior por el equipo de un compañero (repositorio original: https://github.com/Jasiel2023/sistemadiarioalimentacion). En este repositorio se añadieron el `Dockerfile` multi-stage, el `Dockerfile.single`, el `docker-compose.yml` con red y volumen, el `.env.example`, el `.dockerignore` y este `README.md`. Los archivos Docker originales del equipo están en `docs/`.
