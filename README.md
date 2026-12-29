@@ -40,6 +40,11 @@ docker compose ps
 ```
 
 La aplicación queda en **http://localhost:8080** y `http://localhost:8080/salud` responde `OK`.
+
+> **Si el puerto 8080 está ocupado** (error *"Ports are not available"* o *"Intento de acceso a un socket no permitido"*), cambie `APP_PORT` en el `.env`, por ejemplo `APP_PORT=8081`, y ejecute de nuevo `docker compose up -d`. La aplicación quedará en http://localhost:8081.
+>
+> **Si la aplicación se reinicia con "Access denied for user"**, las contraseñas del `.env` se cambiaron después del primer arranque. MySQL solo las aplica con el volumen vacío: ejecute `docker compose down -v` y luego `docker compose up -d` (esto borra los datos de la base).
+
 La primera construcción tarda varios minutos; las siguientes usan la caché.
 
 ### Cargar el catálogo de alimentos
